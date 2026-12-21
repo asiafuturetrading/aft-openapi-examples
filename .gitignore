@@ -1,0 +1,16 @@
+# Only explicitly reviewed tutorial files belong in this repository.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README.zh-CN.md
+!/openapi.json
+!/AFT-Quotes.postman_collection.json
+!/mock.mjs
+!/examples/
+!/examples/quote.mjs
+!/examples/quote.py
+!/scripts/
+!/scripts/postman.mjs
+!/test/
+!/test/quotes.test.mjs

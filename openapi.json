@@ -1,0 +1,311 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "AFT OpenAPI · Local quote examples",
+    "version": "1.0.0",
+    "description": "Local simulation of the single quote design in AFT Standard 0.5.0. All values are synthetic. No authentication, accounts or trading."
+  },
+  "externalDocs": {
+    "description": "AFT Developer Center",
+    "url": "https://open.afttmarkets.com/en/"
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8765",
+      "description": "Local mock only"
+    }
+  ],
+  "security": [],
+  "paths": {
+    "/v1/quotes/{symbolId}": {
+      "get": {
+        "summary": "Read one simulated quote",
+        "operationId": "getQuote",
+        "description": "Choose a fixture by symbol ID. Timestamps are fixed UTC milliseconds. All prices are decimal strings or null. Do not attach credentials.",
+        "parameters": [
+          {
+            "name": "symbolId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128
+            },
+            "examples": {
+              "fresh": {
+                "value": "symbol_gold_demo"
+              },
+              "stale": {
+                "value": "symbol_gold_delayed"
+              },
+              "unavailable": {
+                "value": "symbol_gold_empty"
+              },
+              "missing": {
+                "value": "symbol_missing"
+              }
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Inspect meta.dataStatus and data.delayed before using the fields.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/QuoteResponse"
+                },
+                "examples": {
+                  "fresh": {
+                    "summary": "Simulated XAUUSD, current at the sample time",
+                    "value": {
+                      "data": {
+                        "symbolId": "symbol_gold_demo",
+                        "bid": "2400.00",
+                        "ask": "2400.20",
+                        "last": null,
+                        "sourceTime": 1736164799980,
+                        "receivedAt": 1736164799990,
+                        "delayed": false
+                      },
+                      "meta": {
+                        "requestId": "demo-fresh",
+                        "asOf": 1736164800000,
+                        "dataStatus": "fresh",
+                        "snapshotId": null
+                      }
+                    }
+                  },
+                  "stale": {
+                    "summary": "Simulated XAUUSD, delayed by five minutes",
+                    "value": {
+                      "data": {
+                        "symbolId": "symbol_gold_delayed",
+                        "bid": "2399.10",
+                        "ask": "2399.40",
+                        "last": null,
+                        "sourceTime": 1736164499980,
+                        "receivedAt": 1736164499990,
+                        "delayed": true
+                      },
+                      "meta": {
+                        "requestId": "demo-stale",
+                        "asOf": 1736164800000,
+                        "dataStatus": "stale",
+                        "snapshotId": null
+                      }
+                    }
+                  },
+                  "unavailable": {
+                    "summary": "Known product, no prices",
+                    "value": {
+                      "data": {
+                        "symbolId": "symbol_gold_empty",
+                        "bid": null,
+                        "ask": null,
+                        "last": null,
+                        "sourceTime": 1736164799980,
+                        "receivedAt": 1736164799990,
+                        "delayed": false
+                      },
+                      "meta": {
+                        "requestId": "demo-unavailable",
+                        "asOf": 1736164800000,
+                        "dataStatus": "unavailable",
+                        "snapshotId": null
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown demo symbol.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                },
+                "examples": {
+                  "missing": {
+                    "summary": "No such fixture",
+                    "value": {
+                      "code": "NOT_FOUND",
+                      "message": "Unknown demo symbol.",
+                      "source": "api_gateway",
+                      "upstreamCode": null,
+                      "requestId": "demo-missing",
+                      "retryable": false
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "QuoteResponse": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/Quote"
+          },
+          "meta": {
+            "$ref": "#/components/schemas/Meta"
+          }
+        },
+        "required": [
+          "data",
+          "meta"
+        ],
+        "additionalProperties": false
+      },
+      "Quote": {
+        "type": "object",
+        "properties": {
+          "symbolId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "bid": {
+            "$ref": "#/components/schemas/Price"
+          },
+          "ask": {
+            "$ref": "#/components/schemas/Price"
+          },
+          "last": {
+            "$ref": "#/components/schemas/Price"
+          },
+          "sourceTime": {
+            "type": "integer",
+            "format": "int64",
+            "minimum": 0
+          },
+          "receivedAt": {
+            "type": "integer",
+            "format": "int64",
+            "minimum": 0
+          },
+          "delayed": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "symbolId",
+          "bid",
+          "ask",
+          "last",
+          "sourceTime",
+          "receivedAt",
+          "delayed"
+        ],
+        "additionalProperties": false
+      },
+      "Price": {
+        "oneOf": [
+          {
+            "type": "string",
+            "pattern": "^-?[0-9]+(\\.[0-9]+)?$",
+            "maxLength": 64
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "Meta": {
+        "type": "object",
+        "properties": {
+          "requestId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "asOf": {
+            "type": "integer",
+            "format": "int64",
+            "minimum": 0
+          },
+          "dataStatus": {
+            "type": "string",
+            "enum": [
+              "fresh",
+              "stale",
+              "unavailable"
+            ]
+          },
+          "snapshotId": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "requestId",
+          "asOf",
+          "dataStatus",
+          "snapshotId"
+        ],
+        "additionalProperties": false
+      },
+      "Error": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "const": "NOT_FOUND"
+          },
+          "message": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string",
+            "const": "api_gateway"
+          },
+          "upstreamCode": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "requestId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          },
+          "retryable": {
+            "type": "boolean",
+            "const": false
+          }
+        },
+        "required": [
+          "code",
+          "message",
+          "source",
+          "upstreamCode",
+          "requestId",
+          "retryable"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

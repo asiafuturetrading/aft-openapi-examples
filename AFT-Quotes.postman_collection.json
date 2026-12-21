@@ -1,0 +1,328 @@
+{
+  "info": {
+    "name": "AFT OpenAPI · Quote examples",
+    "description": "[AFT Developer Center](https://open.afttmarkets.com/en/) · [中文开发者中心](https://open.afttmarkets.com/zh/)\n\nExplore four simulated XAUUSD quote scenarios from Asia Future Trading (AFT). All requests use synthetic data on your computer. The unknown symbol example intentionally returns HTTP 404.\n\nOpen a saved example to inspect the response offline. To use **Send**, download the [example repository](https://github.com/asiafuturetrading/aft-openapi-examples), run `node mock.mjs` in its root folder and use the Postman desktop app or Desktop Agent.\n\nKeep authorization set to **No Auth**. Never enter live credentials. The symbol IDs and prices are local fixtures.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "noauth"
+  },
+  "item": [
+    {
+      "name": "Fresh quote",
+      "protocolProfileBehavior": {
+        "followRedirects": false,
+        "disableCookies": true
+      },
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8765/v1/quotes/symbol_gold_demo",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8765",
+          "path": [
+            "v1",
+            "quotes",
+            "symbol_gold_demo"
+          ]
+        },
+        "description": "Read a synthetic XAUUSD quote."
+      },
+      "response": [
+        {
+          "name": "Fresh quote",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8765/v1/quotes/symbol_gold_demo",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8765",
+              "path": [
+                "v1",
+                "quotes",
+                "symbol_gold_demo"
+              ]
+            },
+            "description": "Read a synthetic XAUUSD quote."
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"data\": {\n    \"symbolId\": \"symbol_gold_demo\",\n    \"bid\": \"2400.00\",\n    \"ask\": \"2400.20\",\n    \"last\": null,\n    \"sourceTime\": 1736164799980,\n    \"receivedAt\": 1736164799990,\n    \"delayed\": false\n  },\n  \"meta\": {\n    \"requestId\": \"demo-fresh\",\n    \"asOf\": 1736164800000,\n    \"dataStatus\": \"fresh\",\n    \"snapshotId\": null\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Stale quote",
+      "protocolProfileBehavior": {
+        "followRedirects": false,
+        "disableCookies": true
+      },
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8765/v1/quotes/symbol_gold_delayed",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8765",
+          "path": [
+            "v1",
+            "quotes",
+            "symbol_gold_delayed"
+          ]
+        },
+        "description": "Identify an older quote before displaying its price."
+      },
+      "response": [
+        {
+          "name": "Stale quote",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8765/v1/quotes/symbol_gold_delayed",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8765",
+              "path": [
+                "v1",
+                "quotes",
+                "symbol_gold_delayed"
+              ]
+            },
+            "description": "Identify an older quote before displaying its price."
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"data\": {\n    \"symbolId\": \"symbol_gold_delayed\",\n    \"bid\": \"2399.10\",\n    \"ask\": \"2399.40\",\n    \"last\": null,\n    \"sourceTime\": 1736164499980,\n    \"receivedAt\": 1736164499990,\n    \"delayed\": true\n  },\n  \"meta\": {\n    \"requestId\": \"demo-stale\",\n    \"asOf\": 1736164800000,\n    \"dataStatus\": \"stale\",\n    \"snapshotId\": null\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Quote unavailable",
+      "protocolProfileBehavior": {
+        "followRedirects": false,
+        "disableCookies": true
+      },
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8765/v1/quotes/symbol_gold_empty",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8765",
+          "path": [
+            "v1",
+            "quotes",
+            "symbol_gold_empty"
+          ]
+        },
+        "description": "Handle a known symbol with no available quote."
+      },
+      "response": [
+        {
+          "name": "Quote unavailable",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8765/v1/quotes/symbol_gold_empty",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8765",
+              "path": [
+                "v1",
+                "quotes",
+                "symbol_gold_empty"
+              ]
+            },
+            "description": "Handle a known symbol with no available quote."
+          },
+          "status": "OK",
+          "code": 200,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"data\": {\n    \"symbolId\": \"symbol_gold_empty\",\n    \"bid\": null,\n    \"ask\": null,\n    \"last\": null,\n    \"sourceTime\": 1736164799980,\n    \"receivedAt\": 1736164799990,\n    \"delayed\": false\n  },\n  \"meta\": {\n    \"requestId\": \"demo-unavailable\",\n    \"asOf\": 1736164800000,\n    \"dataStatus\": \"unavailable\",\n    \"snapshotId\": null\n  }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Unknown symbol",
+      "protocolProfileBehavior": {
+        "followRedirects": false,
+        "disableCookies": true
+      },
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8765/v1/quotes/symbol_missing",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8765",
+          "path": [
+            "v1",
+            "quotes",
+            "symbol_missing"
+          ]
+        },
+        "description": "Inspect the error returned for an unknown symbol."
+      },
+      "response": [
+        {
+          "name": "Unknown symbol",
+          "originalRequest": {
+            "method": "GET",
+            "auth": {
+              "type": "noauth"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8765/v1/quotes/symbol_missing",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8765",
+              "path": [
+                "v1",
+                "quotes",
+                "symbol_missing"
+              ]
+            },
+            "description": "Inspect the error returned for an unknown symbol."
+          },
+          "status": "Not Found",
+          "code": 404,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": "{\n  \"code\": \"NOT_FOUND\",\n  \"message\": \"Unknown demo symbol.\",\n  \"source\": \"api_gateway\",\n  \"upstreamCode\": null,\n  \"requestId\": \"demo-missing\",\n  \"retryable\": false\n}"
+        }
+      ]
+    }
+  ]
+}
