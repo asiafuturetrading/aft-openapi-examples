@@ -1,6 +1,6 @@
 # AFT OpenAPI 报价示例
 
-[AFT 开发者中心](https://open.afttmarkets.com/zh/) · [体验模拟工作台](https://open.afttmarkets.com/zh/workbench/) · [Postman 工作区](https://www.postman.com/kalshtech-5605562/aft-openapi-examples/overview) · [English](README.md)
+[AFT 开发者中心](https://open.afttmarkets.com/zh/) · [体验模拟工作台](https://open.afttmarkets.com/zh/workbench/) · [Postman 工作区](https://www.postman.com/asiafuturetrading/aft-openapi-examples/overview) · [English](README.md)
 
 以模拟黄金报价 XAUUSD 演示 `GET /v1/quotes/{symbolId}` 如何返回正常报价、延时报价、暂无报价和找不到品种四种结果。可以在 [Postman](AFT-Quotes.postman_collection.json) 中查看已保存的响应，也可以启动本机服务运行 [OpenAPI 示例](openapi.json)。无需安装依赖包、登录或填写密钥。
 
