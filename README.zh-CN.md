@@ -53,3 +53,17 @@ node --test
 测试使用临时本机端口，核对请求目标、HTTP 状态码和响应内容。
 
 截图、问题反馈和示例文件中只使用模拟数据。请勿提交账户资料或任何凭据。
+
+## 公司与监管信息
+
+Asia Future Trading（AFT）为品牌名称。[AFT 官网](https://www.afttmarkets.com/zh-CN/)由 **Asia Future Trading Corporation Limited** 运营。该公司在圣文森特和格林纳丁斯注册，注册号为 **25606 BC 2019**。公司注册本身不授予金融服务许可。
+
+**ASIA FUTURE PRIME PTY LTD** 是独立的澳大利亚公司（ACN 693 357 916，[ABN 21 693 357 916](https://abr.business.gov.au/ABN/View?abn=21693357916)）。该公司持有[澳大利亚金融服务牌照 700318](https://service.asic.gov.au/search/EntityDetail?LicenceNumber=700318&PermissionType=Australian%20financial%20services%20licensees&licenceName=ASIA%20FUTURE%20PRIME%20PTY%20LTD)，澳大利亚证券和投资委员会（ASIC）列明的许可业务**仅限批发客户**。该牌照不涵盖上述网站运营主体。AFT 不向位于澳大利亚的客户提供服务。
+
+请查阅[客户协议](https://www.afttmarkets.com/zh-CN/company/legal-documents#doc-client-agreement)确认签约主体。杠杆产品交易存在较高的亏损风险，详情请参阅[风险提示](https://www.afttmarkets.com/zh-CN/company/legal-documents#doc-risk-warning-statement)和[法律文件](https://www.afttmarkets.com/zh-CN/company/legal-documents)。
+
+## 联系与社交渠道
+
+[联系 AFT](https://www.afttmarkets.com/zh-CN/company/contact) · [查看 Trustpilot 用户评价与平台公告](https://www.trustpilot.com/review/afttmarkets.com)
+
+[LinkedIn](https://www.linkedin.com/company/asia-future-trading/) · [YouTube](https://www.youtube.com/@aftbrokerofficial) · [X](https://x.com/AFTmarketglobal) · [Instagram](https://www.instagram.com/aftglobal.official/) · [Facebook](https://www.facebook.com/profile.php?id=61595363702807) · [Threads](https://www.threads.com/@aftglobalofficial)

@@ -63,3 +63,17 @@ node --test
 The tests use a temporary loopback port and check the response bodies, expected statuses, and request destinations.
 
 Use only synthetic data in screenshots, issues and example files. Keep account information and credentials private.
+
+## Company and regulatory information
+
+Asia Future Trading (AFT) is a brand. **Asia Future Trading Corporation Limited** operates the [AFT website](https://www.afttmarkets.com/). It is registered in Saint Vincent and the Grenadines under **25606 BC 2019**. Company registration does not confer a financial services licence.
+
+**ASIA FUTURE PRIME PTY LTD** (ACN 693 357 916, [ABN 21 693 357 916](https://abr.business.gov.au/ABN/View?abn=21693357916)) is a separate Australian company. Its [Australian financial services licence 700318](https://service.asic.gov.au/search/EntityDetail?LicenceNumber=700318&PermissionType=Australian%20financial%20services%20licensees&licenceName=ASIA%20FUTURE%20PRIME%20PTY%20LTD) covers the services listed by ASIC for **wholesale clients only**. The licence does not extend to the website operator. AFT does not offer services to clients located in Australia.
+
+Your [client agreement](https://www.afttmarkets.com/company/legal-documents#doc-client-agreement) identifies the company you contract with. Trading leveraged products carries a high risk of loss. Read the [risk warning](https://www.afttmarkets.com/company/legal-documents#doc-risk-warning-statement) and [legal documents](https://www.afttmarkets.com/company/legal-documents).
+
+## Contact and community
+
+[Contact AFT](https://www.afttmarkets.com/company/contact) · [Reviews and platform notices on Trustpilot](https://www.trustpilot.com/review/afttmarkets.com)
+
+[LinkedIn](https://www.linkedin.com/company/asia-future-trading/) · [YouTube](https://www.youtube.com/@aftbrokerofficial) · [X](https://x.com/AFTmarketglobal) · [Instagram](https://www.instagram.com/aftglobal.official/) · [Facebook](https://www.facebook.com/profile.php?id=61595363702807) · [Threads](https://www.threads.com/@aftglobalofficial)
