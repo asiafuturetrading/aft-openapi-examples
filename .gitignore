@@ -4,6 +4,9 @@
 !/.gitattributes
 !/README.md
 !/README.zh-CN.md
+!/README.ko.md
+!/README.ja.md
+!/CHANGELOG.md
 !/openapi.json
 !/AFT-Quotes.postman_collection.json
 !/mock.mjs

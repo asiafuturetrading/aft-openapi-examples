@@ -1,6 +1,6 @@
-# AFT OpenAPI quote examples
+# AFT OpenAPI examples for simulated gold quotes (XAUUSD)
 
-[AFT Developer Center](https://open.afttmarkets.com/en/) · [Simulated workbench](https://open.afttmarkets.com/en/workbench/) · [Postman workspace](https://www.postman.com/asiafuturetrading/aft-openapi-examples/overview) · [简体中文](README.zh-CN.md)
+[AFT Developer Center](https://open.afttmarkets.com/en/) · [Simulated workbench](https://open.afttmarkets.com/en/workbench/) · [Postman workspace](https://www.postman.com/asiafuturetrading/aft-openapi-examples/overview) · [简体中文](README.zh-CN.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Changelog](CHANGELOG.md)
 
 Explore how Asia Future Trading (AFT) represents a quote in `GET /v1/quotes/{symbolId}`. The four XAUUSD examples cover current, delayed, unavailable and unknown-symbol responses. Inspect saved responses in [Postman](AFT-Quotes.postman_collection.json) or run the [OpenAPI example](openapi.json) locally. No packages, API keys, or account required.
 
