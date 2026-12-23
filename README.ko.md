@@ -2,6 +2,10 @@
 
 [AFT 개발자 센터](https://open.afttmarkets.com/ko/) · [모의 워크벤치](https://open.afttmarkets.com/ko/workbench/) · [Postman 워크스페이스](https://www.postman.com/asiafuturetrading/aft-openapi-examples/overview) · [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [변경 이력](CHANGELOG.md)
 
+[금 시세 API 가이드](https://open.afttmarkets.com/ko/examples/gold-price-api/) · [Postman에서 예제 보기](https://www.postman.com/asiafuturetrading/aft-openapi-examples/collection/assx3cl/aft-openapi-quote-examples) · [Run in Postman](https://god.gw.postman.com/run-collection/60997276-a0fba7a7-13b1-483a-afca-f96c36ada841?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D60997276-a0fba7a7-13b1-483a-afca-f96c36ada841%26entityType%3Dcollection%26workspaceId%3D6bcd066e-27c1-43bf-b05f-3d604358801a)
+
+Postman에 로그인하면 컬렉션을 내 워크스페이스에 복사할 수 있습니다. 복사한 뒤에는 컴퓨터에서 모의 서버를 별도로 실행하세요.
+
 Asia Future Trading(AFT)의 `GET /v1/quotes/{symbolId}` 응답을 금(XAUUSD) 모의 시세로 확인할 수 있습니다. 최신 시세, 지연 시세, 시세 없음, 등록되지 않은 종목 코드의 네 가지 상황을 비교해 보세요. [Postman 컬렉션](AFT-Quotes.postman_collection.json)에 저장된 응답을 살펴보거나 [OpenAPI 예제](openapi.json)를 로컬에서 실행할 수 있습니다. 별도의 패키지, 계좌, API 키는 필요하지 않습니다.
 
 [AFT Standard 0.5.0 공개 명세](https://open.afttmarkets.com/specs/ko/standard/openapi.json)에서 이 작업의 상태는 `design`입니다. 이 예제는 응답 형식만 로컬에서 재현합니다. 가격과 시각은 고정된 가상 데이터이며 실제 거래에는 사용할 수 없습니다.

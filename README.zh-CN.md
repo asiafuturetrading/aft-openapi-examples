@@ -2,6 +2,10 @@
 
 [AFT 开发者中心](https://open.afttmarkets.com/zh/) · [体验模拟工作台](https://open.afttmarkets.com/zh/workbench/) · [Postman 工作区](https://www.postman.com/asiafuturetrading/aft-openapi-examples/overview) · [English](README.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [更新记录](CHANGELOG.md)
 
+[黄金报价 API 教程](https://open.afttmarkets.com/zh/examples/gold-price-api/) · [在 Postman 查看示例](https://www.postman.com/asiafuturetrading/aft-openapi-examples/collection/assx3cl/aft-openapi-quote-examples) · [Run in Postman](https://god.gw.postman.com/run-collection/60997276-a0fba7a7-13b1-483a-afca-f96c36ada841?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D60997276-a0fba7a7-13b1-483a-afca-f96c36ada841%26entityType%3Dcollection%26workspaceId%3D6bcd066e-27c1-43bf-b05f-3d604358801a)
+
+登录 Postman 后，您可以将集合复制到自己的工作区。复制集合后仍需在本机启动模拟服务。
+
 以模拟黄金报价 XAUUSD 演示 `GET /v1/quotes/{symbolId}` 如何返回正常报价、延时报价、暂无报价和找不到品种四种结果。可以在 [Postman](AFT-Quotes.postman_collection.json) 中查看已保存的响应，也可以启动本机服务运行 [OpenAPI 示例](openapi.json)。无需安装依赖包、登录或填写密钥。
 
 [AFT Standard 0.5.0 公开规范](https://open.afttmarkets.com/specs/zh/standard/openapi.json)将该操作标记为设计阶段。示例只在本机模拟响应格式。时间和价格均为虚构的固定样本，不能用于交易。

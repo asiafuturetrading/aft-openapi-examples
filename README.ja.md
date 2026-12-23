@@ -2,6 +2,10 @@
 
 [AFT 開発者センター](https://open.afttmarkets.com/ja/) · [模擬ワークベンチ](https://open.afttmarkets.com/ja/workbench/) · [Postman ワークスペース](https://www.postman.com/asiafuturetrading/aft-openapi-examples/overview) · [English](README.md) · [简体中文](README.zh-CN.md) · [한국어](README.ko.md) · [変更履歴](CHANGELOG.md)
 
+[金価格 API ガイド](https://open.afttmarkets.com/ja/examples/gold-price-api/) · [Postman でサンプルを見る](https://www.postman.com/asiafuturetrading/aft-openapi-examples/collection/assx3cl/aft-openapi-quote-examples) · [Run in Postman](https://god.gw.postman.com/run-collection/60997276-a0fba7a7-13b1-483a-afca-f96c36ada841?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D60997276-a0fba7a7-13b1-483a-afca-f96c36ada841%26entityType%3Dcollection%26workspaceId%3D6bcd066e-27c1-43bf-b05f-3d604358801a)
+
+Postman にサインインすると、ご自身のワークスペースにコレクションをコピーできます。コピー後、模擬サーバーを別途起動してください。
+
 金（XAUUSD）の模擬レートを使って、Asia Future Trading（AFT）の `GET /v1/quotes/{symbolId}` のレスポンスを比較できます。最新レート、遅延レート、レートがない場合、未登録の銘柄コードの 4 種類を用意しています。[Postman コレクション](AFT-Quotes.postman_collection.json)に保存された例を確認するか、[OpenAPI サンプル](openapi.json)をローカルで実行してください。追加パッケージ、取引口座、API キーは不要です。
 
 [AFT Standard 0.5.0 公開仕様](https://open.afttmarkets.com/specs/ja/standard/openapi.json)では、この操作のステータスは `design` です。サンプルはレスポンスの形式だけをローカルで再現します。価格と時刻は固定された架空のデータで、実際の取引には使えません。

@@ -2,6 +2,10 @@
 
 [AFT Developer Center](https://open.afttmarkets.com/en/) · [Simulated workbench](https://open.afttmarkets.com/en/workbench/) · [Postman workspace](https://www.postman.com/asiafuturetrading/aft-openapi-examples/overview) · [简体中文](README.zh-CN.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Changelog](CHANGELOG.md)
 
+[gold price API tutorial](https://open.afttmarkets.com/en/examples/gold-price-api/) · [View examples in Postman](https://www.postman.com/asiafuturetrading/aft-openapi-examples/collection/assx3cl/aft-openapi-quote-examples) · [Run in Postman](https://god.gw.postman.com/run-collection/60997276-a0fba7a7-13b1-483a-afca-f96c36ada841?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D60997276-a0fba7a7-13b1-483a-afca-f96c36ada841%26entityType%3Dcollection%26workspaceId%3D6bcd066e-27c1-43bf-b05f-3d604358801a)
+
+Sign in to fork the collection into your workspace. A fork only copies the requests. Start the mock separately on your computer.
+
 Explore how Asia Future Trading (AFT) represents a quote in `GET /v1/quotes/{symbolId}`. The four XAUUSD examples cover current, delayed, unavailable and unknown-symbol responses. Inspect saved responses in [Postman](AFT-Quotes.postman_collection.json) or run the [OpenAPI example](openapi.json) locally. No packages, API keys, or account required.
 
 The [AFT Standard 0.5.0 specification](https://open.afttmarkets.com/specs/en/standard/openapi.json) marks this operation as **design**. This example implements only its response shapes on your computer. It uses fixed, fictional prices and times. A quote cannot be traded here.
